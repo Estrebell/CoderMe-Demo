@@ -3,7 +3,4 @@
 @media(max-width:760px){.heroGrid,.lessonGrid,.contactGrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{padding:65px 0}.code{transform:none}.courseGrid{grid-template-columns:1fr}}
 @media(max-width:600px){.links{display:none;position:absolute;top:71px;left:0;right:0;background:#12111e;padding:20px;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.actions .btn:not(.primary){display:none}.cards,.two{grid-template-columns:1fr}.page{padding:42px 0}.auth{padding:23px}.heading h2{font-size:29px}}
 
-.gate{position:fixed;inset:0;z-index:999;display:grid;place-items:center;padding:20px;background:rgba(5,5,12,.82);backdrop-filter:blur(4px)}
-.gatebox{max-width:420px;width:100%;padding:28px;border-radius:18px;background:#14142a;border:1px solid #2c2c52;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.gatebox h2{margin:0 0 8px}.gateactions{display:flex;gap:10px;justify-content:center;margin:18px 0 10px}
-.gateclose{background:none;border:0;color:#b9adff;cursor:pointer;font:inherit}
+.bar.locked{opacity:.45;pointer-events:none;cursor:not-allowed}
