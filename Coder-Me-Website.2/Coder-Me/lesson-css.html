@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090912"><title>CSS Selectors | Coder Me</title><link rel="stylesheet" href="style.css"></head><body><header class="nav"><div class="container navin"><a class="brand" href="index.html"><span class="mark">CDM</span>Coder <em>Me</em></a><button class="menu">☰</button><nav class="links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="courses.html">Courses</a><a href="contact.html">Contact</a></nav><div class="actions"><a class="btn" data-guest href="login.html">Log in</a><a class="btn primary" data-guest href="signup.html">Sign up</a></div></div></header><main class="page"><div class="container"><div class="title"><span class="eyebrow">CSS · LESSON 01</span><h1>Understanding CSS Selectors</h1><p>Learn how CSS targets HTML elements for styling.</p></div><div class="lessonGrid"><article class="lesson"><span class="eyebrow">CSS ESSENTIALS</span><h2>What is CSS?</h2><p>CSS stands for Cascading Style Sheets. It controls how HTML content looks, including colors, spacing, fonts, and layout.</p><h2>What is a selector?</h2><p>A selector identifies which HTML element or group of elements should receive a style.</p><h2>Three beginner selectors</h2><ul><li><b>Element:</b> selects tag names such as <code>h1</code>.</li><li><b>Class:</b> selects elements with a class and starts with a period.</li><li><b>ID:</b> selects an element with a matching ID and starts with a hash.</li></ul><h2>Example</h2><pre><code>/* Element selector */
+h1 {
+  color: purple;
+}
+
+/* Class selector */
+.introduction {
+  font-size: 18px;
+}
+
+/* ID selector */
+#title {
+  text-align: center;
+}</code></pre><h2>Connect CSS to HTML</h2><pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre><p>Select an element, then add style declarations inside curly braces.</p><a class="btn" href="courses.html">← Back to courses</a></article><aside class="lesson"><h3>Lesson checklist</h3><label class="check"><input type="checkbox"> Element selectors target tag names.</label><label class="check"><input type="checkbox"> Class selectors start with a period.</label><label class="check"><input type="checkbox"> ID selectors start with a hash.</label><div id="notice" class="notice"></div><button class="btn primary" data-done="css" style="width:100%">Mark lesson complete ✓</button></aside></div></div></main><footer class="footer"><div class="container footin"><span>© 2026 Coder Me · Learn to code. Build your future.</span><span><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="contact.html">Contact</a></span></div></footer><script src="script.js"></script></body></html>
